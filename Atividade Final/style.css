@@ -1,0 +1,176 @@
+@font-face {
+    font-family: gotica;
+    src: url(/fontes/CantaraGotica.ttf);
+}
+
+body{
+    background-image: url("/imagens/1920x1080-hd-christmas-kz5bs357bd5r3si2 - Editado.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    color: black; 
+    font-family: Arial, sans-serif;
+}
+
+.titulo-efeito{
+    font-family: gotica;
+    text-align: center;
+    font-size: 75px;
+    transition: font-size 1s ease;
+    color: black;
+}
+
+.titulo-efeito:hover {
+    font-size: 45px;
+    color: red; 
+    cursor: pointer;
+}
+
+h2{
+    font-family: gotica;
+    text-align: center;
+    font-size: 100px;
+    color: black; 
+}
+
+.lista-produtos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.produto-card {
+    background-color: black; 
+    border-radius: 5px;
+    padding: 10px;
+    width: 200px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.produto-card:hover {
+    transform: scale(1.05);
+}
+
+.foto-produto {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 3px;
+    margin-bottom: 10px;
+}
+
+.produto-card h3 {
+    font-size: 20px;
+    margin: 5px 0;
+    color: red;
+}
+
+.produto-card p {
+    font-size: 16px;
+    margin: 5px 0 0 0;
+    color: white;
+    font-weight: bold;
+}
+
+.container-botao {
+    text-align: center; 
+    margin: 50px 0;
+    padding-bottom: 50px;
+}
+
+.botao-rock {
+    display: inline-block; 
+    background-color: black; 
+    color: red; 
+    font-family: gotica; 
+    font-size: 26px; 
+    padding: 12px 35px;
+    border: 2px solid red; 
+    border-radius: 5px; 
+    text-decoration: none; 
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.botao-rock:hover {
+    background-color: red; 
+    color: black; 
+    cursor: pointer;
+}
+
+/* --- NOVOS ESTILOS PARA A PÁGINA DE CONTATO --- */
+
+.secao-contato {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.7);
+    border-radius: 10px;
+}
+
+.formulario-rock {
+    padding: 20px;
+}
+
+.campo {
+    margin-bottom: 20px;
+}
+
+.campo label {
+    display: block;
+    font-size: 20px;
+    color: red;
+    margin-bottom: 5px;
+    font-family: 'Arial Black', sans-serif;
+}
+
+.campo input[type="text"],
+.campo input[type="email"],
+.campo textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid red;
+    border-radius: 5px;
+    background-color: #333;
+    color: white;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.campo textarea {
+    resize: vertical;
+}
+
+.botao-enviar {
+    display: block;
+    width: 100%;
+    font-family: gotica;
+    font-size: 28px;
+    padding: 15px;
+    background-color: red;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 30px;
+    transition: background-color 0.3s ease;
+}
+
+.botao-enviar:hover {
+    background-color: darkred;
+}
+
+.botao-voltar {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 18px;
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.botao-voltar:hover {
+    color: red;
+}

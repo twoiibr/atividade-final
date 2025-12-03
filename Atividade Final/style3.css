@@ -1,0 +1,260 @@
+@font-face {
+    font-family: gotica;
+    src: url(/fontes/CantaraGotica.ttf);
+}
+
+body{
+    background-image: url("/imagens/1920x1080-hd-christmas-kz5bs357bd5r3si2 - Editado.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    color: black; 
+    font-family: Arial, sans-serif;
+}
+
+.menu-principal {
+    background-color: black;
+    padding: 15px 0;
+    border-bottom: 3px solid red;
+    text-align: center;
+}
+
+.menu-principal ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu-principal li {
+    display: inline;
+    margin: 0 15px;
+}
+
+.menu-principal a {
+    text-decoration: none;
+    color: white;
+    font-family: 'Arial Black', sans-serif;
+    font-size: 18px;
+    padding: 5px 10px;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+.menu-principal a:hover {
+    color: red;
+    border-bottom: 2px solid red;
+}
+
+.titulo-efeito{
+    font-family: gotica;
+    text-align: center;
+    font-size: 75px;
+    transition: font-size 1s ease;
+    color: black;
+    margin-top: 50px; 
+}
+
+.titulo-efeito:hover {
+    font-size: 45px;
+    color: red; 
+    cursor: pointer;
+}
+
+.lista-produtos, .lista-frases, .lista-curiosidades {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.produto-card, .frase-card {
+    background-color: black; 
+    border-radius: 5px;
+    padding: 10px;
+    width: 200px;
+    text-align: center;
+    transition: transform 0.3s ease;
+    border: 4px solid red; 
+    box-shadow: 0 0 10px rgba(255, 0, 0, 0.8);
+}
+
+.produto-card:hover, .frase-card:hover {
+    transform: scale(1.05);
+}
+
+.foto-produto {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 3px;
+    margin-bottom: 10px;
+}
+
+.produto-card h3, .curiosidade-card h3 {
+    font-size: 20px;
+    margin: 5px 0;
+    color: red;
+}
+
+.produto-card p {
+    font-size: 16px;
+    margin: 5px 0 0 0;
+    color: white;
+    font-weight: bold;
+}
+
+.container-botao {
+    text-align: center; 
+    margin: 50px 0;
+    padding-bottom: 50px;
+}
+
+.botao-rock {
+    display: inline-block; 
+    background-color: black; 
+    color: red; 
+    font-family: gotica; 
+    font-size: 26px; 
+    padding: 12px 35px;
+    border: 2px solid red; 
+    border-radius: 5px; 
+    text-decoration: none; 
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.botao-rock:hover {
+    background-color: red; 
+    color: black; 
+    cursor: pointer;
+}
+
+.secao-contato {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.7);
+    border-radius: 10px;
+}
+
+.formulario-rock {
+    padding: 20px;
+}
+
+.campo {
+    margin-bottom: 20px;
+}
+
+.campo label {
+    display: block;
+    font-size: 20px;
+    color: red;
+    margin-bottom: 5px;
+    font-family: 'Arial Black', sans-serif;
+}
+
+.campo input[type="text"],
+.campo input[type="email"],
+.campo textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid red;
+    border-radius: 5px;
+    background-color: #333;
+    color: white;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.campo textarea {
+    resize: vertical;
+}
+
+.botao-enviar {
+    display: block;
+    width: 100%;
+    font-family: gotica;
+    font-size: 28px;
+    padding: 15px;
+    background-color: red;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 30px;
+    transition: background-color 0.3s ease;
+}
+
+.botao-enviar:hover {
+    background-color: darkred;
+}
+
+.container-botoes {
+    text-align: center;
+    margin: 40px auto 20px;
+}
+
+.botao-voltar {
+    display: inline-block;
+    margin: 0 10px;
+    font-size: 20px;
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    width: fit-content;
+    padding: 10px 20px;
+    border: 1px solid white;
+    border-radius: 5px;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.botao-voltar:hover {
+    color: red;
+    border-color: red;
+}
+
+.frase-card {
+    width: 300px; 
+    padding: 25px 20px;
+}
+
+.frase-card p {
+    font-size: 18px;
+    font-style: italic;
+    margin-bottom: 15px;
+    text-align: center;
+    color: white;
+}
+
+.frase-card h4 {
+    margin: 10px 0 0 0;
+    text-align: center;
+    font-weight: bold;
+    color: red;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+
+.curiosidade-card {
+    background-color: rgba(0, 0, 0, 0.9);
+    width: 350px;
+    padding: 25px;
+    border: 2px solid white;
+    border-radius: 15px;
+    text-align: left;
+    transition: box-shadow 0.3s ease;
+}
+
+.curiosidade-card:hover {
+    box-shadow: 0 0 15px red;
+}
+
+.curiosidade-card h3 {
+    font-family: 'Arial Black', sans-serif;
+    border-bottom: 1px dashed red;
+    padding-bottom: 10px;
+}
+
+.curiosidade-card p {
+    color: white;
+    font-size: 16px;
+    line-height: 1.5;
+}
